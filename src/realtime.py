@@ -4,7 +4,7 @@ import numpy as np
 import mediapipe as mp
 from collections import deque, Counter
 
-model = joblib.load("models/best_model.joblib")
+model = joblib.load("models/best_model_aug.joblib")
 mp_hands = mp.solutions.hands
 mp_draw = mp.solutions.drawing_utils
 
