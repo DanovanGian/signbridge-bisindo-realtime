@@ -16,6 +16,7 @@ def to_features(result):
     hands = []
     for hl in result.multi_hand_landmarks:
         hands.append(np.array([[p.x, p.y] for p in hl.landmark]))
+    hands = hands[:2]
     hands.sort(key=lambda h: h[0][0])
     pts = np.concatenate(hands, axis=0)
     pts = pts - hands[0][0]
