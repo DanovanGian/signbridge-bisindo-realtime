@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SignBridge BISINDO</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; text-align: center; }
+    h1 { margin: 16px 0 4px; }
+    .stage { position: relative; display: inline-block; margin-top: 12px; }
+    video, canvas { width: 640px; max-width: 95vw; border-radius: 12px; transform: scaleX(-1); }
+    canvas { position: absolute; left: 0; top: 0; }
+    #letter { font-size: 96px; font-weight: 700; height: 110px; }
+    #info { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <h1>SignBridge</h1>
+  <p>Pengenalan huruf Bahasa Isyarat Indonesia (BISINDO) real-time</p>
+  <div class="stage">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="overlay"></canvas>
+  </div>
+  <div id="letter">-</div>
+  <div id="info">Memuat model...</div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
